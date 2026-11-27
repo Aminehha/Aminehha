@@ -67,6 +67,8 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > **Event website & event organization**
 >
 > [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Algomania-00E5FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://algomania-five.vercel.app)
+> [![Tech](https://img.shields.io/badge/React_19-TanStack_Start-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0A0F1C)](https://algomania-five.vercel.app)
+> [![3D](https://img.shields.io/badge/Three.js-Interactive_3D-FFFFFF?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0A0F1C)](https://algomania-five.vercel.app)
 >
 > **Context:** a computer science event connected to the **University of Béjaïa, Algeria**, bringing together event information and computer science content.
 >
@@ -79,11 +81,26 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 >
 > **Work areas:** web design, web development, event organization, and security awareness.
 >
+> #### 🗺️ Explore Algomania — Routes & Features
+>
+> | Path | Section | Description |
+> | :--- | :--- | :--- |
+> | [`/`](https://algomania-five.vercel.app/) | **🏠 Home** | Language switcher (`EN` / `FR` / `AR`) & main navigation to Event and Computer Skills |
+> | [`/tree`](https://algomania-five.vercel.app/tree) | **🌳 ALGOMANIA Event** | Interactive event tree, **Computer Generations**, **Programming**, **Legends**, **Econotique**, and mini-games (*Infopoly*, *Carte Perforée*, *Câblage*, *Monde Inversé*, *Nombre Mystère*, *Pong*, *Pierre-Feuille-Ciseaux*) |
+> | [`/skills`](https://algomania-five.vercel.app/skills) | **💻 Computer Skills** | Interactive **Solar Tracker** simulation & core computer science skill modules |
+> | [`/hardware`](https://algomania-five.vercel.app/hardware) | **🔧 Hardware Explorer** | Interactive 3D **PC Model** & **Exploded View** of CPU, GPU, RAM, SSD, Motherboard, PSU, and Cooling |
+>
+> #### 📸 Preview & Demo Video
+>
 > <p align="center">
 >   <a href="https://algomania-five.vercel.app">
 >     <img src="./assets/algomania-1.jpg" alt="Algomania 1.0 Hero" width="47%" />
 >     <img src="./assets/algomania-2.jpg" alt="Algomania 1.0 Sections" width="47%" />
 >   </a>
+> </p>
+>
+> <p align="center">
+>   <a href="./assets/algomania-demo.mp4">🎥 <b>Watch Algomania 1.0 Walkthrough Video</b></a>
 > </p>
 
 > ### <img src="./assets/project-skillora.svg" alt="Skillora — learning and creator dashboard" width="960" />
