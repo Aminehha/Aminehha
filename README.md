@@ -66,6 +66,8 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > ### <img src="./assets/project-algomania.svg" alt="Algomania — university event website and event organization" width="960" />
 > **Event website & event organization**
 >
+> [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Algomania-00E5FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://algomania-five.vercel.app)
+>
 > **Context:** a computer science event connected to the **University of Béjaïa, Algeria**, bringing together event information and computer science content.
 >
 > **My contribution:** website development and participation in organizing the event.
@@ -76,6 +78,13 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > - Applying basic security checks to the website.
 >
 > **Work areas:** web design, web development, event organization, and security awareness.
+>
+> <p align="center">
+>   <a href="https://algomania-five.vercel.app">
+>     <img src="./assets/algomania-1.jpg" alt="Algomania 1.0 Hero" width="47%" />
+>     <img src="./assets/algomania-2.jpg" alt="Algomania 1.0 Sections" width="47%" />
+>   </a>
+> </p>
 
 > ### <img src="./assets/project-skillora.svg" alt="Skillora — learning and creator dashboard" width="960" />
 > **Learning & creator dashboard · Node.js + SQLite**
