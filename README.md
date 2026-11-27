@@ -108,6 +108,11 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > ### <img src="./assets/project-skillora.svg" alt="Skillora — learning and creator dashboard" width="960" />
 > **Learning & creator dashboard · Node.js + SQLite**
 >
+> [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Skillora-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://skillora-one-rose.vercel.app)
+> [![Backend](https://img.shields.io/badge/Node.js-SQLite-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0A0F1C)](https://skillora-one-rose.vercel.app)
+>
+> 🔗 **Live Website:** [https://skillora-one-rose.vercel.app](https://skillora-one-rose.vercel.app)
+>
 > **Purpose:** a dashboard for learning and creator activity, with a Node.js backend, JSON APIs, and SQLite persistence.
 >
 > **Implemented in the code**
