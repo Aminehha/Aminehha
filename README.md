@@ -70,6 +70,8 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > [![Tech](https://img.shields.io/badge/React_19-TanStack_Start-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0A0F1C)](https://algomania-five.vercel.app)
 > [![3D](https://img.shields.io/badge/Three.js-Interactive_3D-FFFFFF?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0A0F1C)](https://algomania-five.vercel.app)
 >
+> 🔗 **Live Website:** [https://algomania-five.vercel.app](https://algomania-five.vercel.app)
+>
 > **Context:** a computer science event connected to the **University of Béjaïa, Algeria**, bringing together event information and computer science content.
 >
 > **My contribution:** website development and participation in organizing the event.
