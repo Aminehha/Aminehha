@@ -127,6 +127,53 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 >
 > **Prototype scope:** content areas such as courses, projects, friends, and files currently use demo views.
 
+> ### <img src="./assets/project-ecostock.svg" alt="EcoStock — stock, customer debts and real profit for small shops" width="960" />
+> **Shop management: stock, debts & real profit**
+>
+> [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_EcoStock-FFCF4A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://ecostock-delta.vercel.app)
+> [![Tech](https://img.shields.io/badge/React_19-TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0A0F1C)](https://github.com/Aminehha/ecostock)
+> [![Database](https://img.shields.io/badge/PostgreSQL-Full_version-4F8CFF?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0A0F1C)](https://github.com/Aminehha/ecostock)
+>
+> 🔗 **Live Website:** [https://ecostock-delta.vercel.app](https://ecostock-delta.vercel.app)
+>
+> **Purpose:** help a small shop see what it really earns. Buy 100 packets and sell 50, and EcoStock counts profit only on the 50 you sold.
+>
+> **What it does**
+> - **Selling:** type a name or scan a barcode, and see the profit before confirming. A sale can be returned.
+> - **Debt book:** who owes what, with every payment.
+> - **Net profit:** rent, electricity and salaries come off the profit.
+> - **To-do list:** empty shelves, goods about to expire, and stock that never sells.
+> - **Languages:** English, French and Arabic, with a full right-to-left layout.
+>
+> **Quality:** the same shop rules run in the browser and in PostgreSQL, and automated tests compare the two.
+>
+> #### 🗺️ Explore EcoStock — Routes & Features
+>
+> | Path | Section | Description |
+> | :--- | :--- | :--- |
+> | [`/`](https://ecostock-delta.vercel.app/) | **🏠 Home** | An interactive shelf: drag to sell coffee and watch the **real profit** |
+> | [`/shop`](https://ecostock-delta.vercel.app/shop) | **🛒 Today** | Sell, see today's earnings, and get a **to-do list** |
+> | [`/shop/products`](https://ecostock-delta.vercel.app/shop/products) | **📦 Products** | Stock levels, prices and **profit per unit** |
+> | [`/shop/debts`](https://ecostock-delta.vercel.app/shop/debts) | **📒 Debts** | What each customer owes, with payments and history |
+> | [`/shop/reports`](https://ecostock-delta.vercel.app/shop/reports) | **📈 Reports** | Profit per day, **best earners**, and where the money went |
+>
+> #### 📸 Preview & Demo
+>
+> <p align="center">
+>   <a href="https://ecostock-delta.vercel.app">
+>     <img src="./assets/ecostock-1.jpg" alt="EcoStock home page with the interactive coffee shelf" width="47%" />
+>     <img src="./assets/ecostock-2.jpg" alt="EcoStock Today page with sales, monthly profit and the to-do list" width="47%" />
+>   </a>
+> </p>
+>
+> <p align="center">
+>   <img src="./assets/ecostock-demo.gif" alt="EcoStock demo: selling, taking a debt payment and switching to Arabic" width="95%" />
+> </p>
+>
+> <p align="center">
+>   <a href="https://github.com/Aminehha/ecostock">📖 <b>Read more about EcoStock</b></a>
+> </p>
+
 <!--
 PROJECT LINKS
 These projects are not yet published on GitHub.
