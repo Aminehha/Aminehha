@@ -105,27 +105,51 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 >   <a href="./assets/algomania-demo.mp4">🎥 <b>Watch Algomania 1.0 Walkthrough Video</b></a>
 > </p>
 
-> ### <img src="./assets/project-skillora.svg" alt="Skillora — learning and creator dashboard" width="960" />
-> **Learning & creator dashboard · Node.js + SQLite**
+> ### <img src="./assets/project-skillora.svg" alt="Skillora — learn to code on a metro map" width="960" />
+> **Course website: learn to code on a metro map**
 >
 > [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Skillora-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://skillora-one-rose.vercel.app)
-> [![Backend](https://img.shields.io/badge/Node.js-SQLite-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0A0F1C)](https://skillora-one-rose.vercel.app)
+> [![Tech](https://img.shields.io/badge/React_19-TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0A0F1C)](https://github.com/Aminehha/skillora)
+> [![Backend](https://img.shields.io/badge/Node.js-SQLite-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0A0F1C)](https://github.com/Aminehha/skillora)
 >
 > 🔗 **Live Website:** [https://skillora-one-rose.vercel.app](https://skillora-one-rose.vercel.app)
 >
-> **Purpose:** a dashboard for learning and creator activity, with a Node.js backend, JSON APIs, and SQLite persistence.
+> **Purpose:** make it clear where to start and what comes next. Each course is a line, each lesson is a stop, and the last stop is something you build.
 >
-> **Implemented in the code**
-> - **Accounts:** registration, sign-in, sign-out, and server-side sessions.
-> - **Tasks:** per-user listings, completion toggles, and deletion.
-> - **Drafts and preferences:** saving drafts, updating profile names, and choosing dashboard widget visibility.
-> - **Data separation:** user-specific queries and persistent storage for accounts, sessions, tasks, and drafts.
+> **What it does**
+> - **Lessons you run:** 14 lessons in web pages, JavaScript and algorithms. The page checks your code and says what is missing.
+> - **Projects:** a final project for every line, with tasks and an editor.
+> - **Friends:** see where each friend is on the map.
+> - **Notes and files:** write a note during a lesson and find it next to its stop.
 >
-> **Security features in the code:** scrypt password hashing, session cookies, CSRF checks, request validation, rate limiting, and parameterized SQL.
+> **Security:** learners' code runs in a locked frame. The full version uses scrypt password hashing, safe session cookies, CSRF checks, rate limiting and parameterized SQL.
 >
-> **Frontend:** HTML, CSS, and JavaScript. The interface adapts an **Elzero Web School** course layout.
+> #### 🗺️ Explore Skillora — Routes & Features
 >
-> **Prototype scope:** content areas such as courses, projects, friends, and files currently use demo views.
+> | Path | Section | Description |
+> | :--- | :--- | :--- |
+> | [`/`](https://skillora-one-rose.vercel.app/) | **🚇 Courses** | The **course map**, your place on it, and your next stop |
+> | [`/learn/js/loops`](https://skillora-one-rose.vercel.app/learn/js/loops) | **💻 Lesson** | Read, change the code, **run it** and get checked |
+> | [`/projects`](https://skillora-one-rose.vercel.app/projects) | **🛠️ Projects** | Final projects and your own ideas, with **task lists** |
+> | [`/friends`](https://skillora-one-rose.vercel.app/friends) | **👥 Friends** | Everyone at their stop on the map |
+> | [`/files`](https://skillora-one-rose.vercel.app/files) | **📝 Files** | Notes and small files |
+>
+> #### 📸 Preview & Demo
+>
+> <p align="center">
+>   <a href="https://skillora-one-rose.vercel.app">
+>     <img src="./assets/skillora-1.jpg" alt="Skillora course map with three crossing lines" width="47%" />
+>     <img src="./assets/skillora-2.jpg" alt="A Skillora lesson with code and its result" width="47%" />
+>   </a>
+> </p>
+>
+> <p align="center">
+>   <img src="./assets/skillora-demo.gif" alt="Skillora demo: fixing a loop, filling in the stop, and seeing friends on the map" width="95%" />
+> </p>
+>
+> <p align="center">
+>   <a href="https://github.com/Aminehha/skillora">📖 <b>Read more about Skillora</b></a>
+> </p>
 
 > ### <img src="./assets/project-ecostock.svg" alt="EcoStock — stock, customer debts and real profit for small shops" width="960" />
 > **Shop management: stock, debts & real profit**
