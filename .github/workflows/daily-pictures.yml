@@ -1,0 +1,32 @@
+name: Daily pictures
+# Redraws the contribution card, the snake and the achievement every day, and keeps them on the "stats" branch.
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  push:
+    branches: [main]
+    paths: [scripts/stats.mjs, .github/workflows/daily-pictures.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Keep yesterday's pictures in case one can't be redrawn
+        run: git clone -q --depth 1 --branch stats "https://github.com/${{ github.repository }}" out || mkdir out
+      - run: node scripts/stats.mjs "${{ github.repository_owner }}" out
+      - name: Save
+        working-directory: out
+        run: |
+          rm -rf .git
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Pictures of today"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}" stats
