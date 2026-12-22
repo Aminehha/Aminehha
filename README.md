@@ -106,29 +106,30 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > </p>
 
 > ### <img src="./assets/project-skillora.svg" alt="Skillora — learn to code on a metro map" width="960" />
-> **Course website: learn to code on a metro map**
+> **A free course website for beginners**
 >
-> [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_Skillora-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://skillora-one-rose.vercel.app)
+> [![Live Demo](https://img.shields.io/badge/🌐_Live_Website-Visit_Skillora-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://skillora-one-rose.vercel.app)
 > [![Tech](https://img.shields.io/badge/React_19-TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0A0F1C)](https://github.com/Aminehha/skillora)
 > [![Backend](https://img.shields.io/badge/Node.js-SQLite-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0A0F1C)](https://github.com/Aminehha/skillora)
 >
 > 🔗 **Live Website:** [https://skillora-one-rose.vercel.app](https://skillora-one-rose.vercel.app)
 >
-> **Purpose:** make it clear where to start and what comes next. Each course is a line, each lesson is a stop, and the last stop is something you build.
+> **Purpose:** help beginners start coding. You read a little, write code on the page, and it tells you if it is right. The courses are drawn as a metro map: a line is a course, a dot is a lesson, and a square is a project.
 >
 > **What it does**
 > - **Lessons you run:** 14 lessons in web pages, JavaScript and algorithms. The page checks your code and says what is missing.
 > - **Projects:** a final project for every line, with tasks and an editor.
-> - **Friends:** see where each friend is on the map.
+> - **Free accounts:** start as a guest, then save your progress online and go on from any device.
+> - **Friends:** add a friend with a code and see each other on the map.
 > - **Notes and files:** write a note during a lesson and find it next to its stop.
 >
-> **Security:** learners' code runs in a locked frame. The full version uses scrypt password hashing, safe session cookies, CSRF checks, rate limiting and parameterized SQL.
+> **Security:** learners' code runs in a locked frame. Accounts use scrypt password hashing, safe session cookies, CSRF checks, rate limiting and parameterized SQL.
 >
 > #### 🗺️ Explore Skillora — Routes & Features
 >
 > | Path | Section | Description |
 > | :--- | :--- | :--- |
-> | [`/`](https://skillora-one-rose.vercel.app/) | **🚇 Courses** | The **course map**, your place on it, and your next stop |
+> | [`/`](https://skillora-one-rose.vercel.app/) | **🚇 Courses** | What Skillora is, the **course map**, and your next lesson |
 > | [`/learn/js/loops`](https://skillora-one-rose.vercel.app/learn/js/loops) | **💻 Lesson** | Read, change the code, **run it** and get checked |
 > | [`/projects`](https://skillora-one-rose.vercel.app/projects) | **🛠️ Projects** | Final projects and your own ideas, with **task lists** |
 > | [`/friends`](https://skillora-one-rose.vercel.app/friends) | **👥 Friends** | Everyone at their stop on the map |
@@ -138,13 +139,13 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 >
 > <p align="center">
 >   <a href="https://skillora-one-rose.vercel.app">
->     <img src="./assets/skillora-1.jpg" alt="Skillora course map with three crossing lines" width="47%" />
+>     <img src="./assets/skillora-1.jpg" alt="Skillora first page with a short explanation and three steps" width="47%" />
 >     <img src="./assets/skillora-2.jpg" alt="A Skillora lesson with code and its result" width="47%" />
 >   </a>
 > </p>
 >
 > <p align="center">
->   <img src="./assets/skillora-demo.gif" alt="Skillora demo: fixing a loop, filling in the stop, and seeing friends on the map" width="95%" />
+>   <img src="./assets/skillora-demo.gif" alt="Skillora demo: a new visitor follows the tips, fixes the code and fills in the first dot" width="95%" />
 > </p>
 >
 > <p align="center">
