@@ -19,7 +19,7 @@ I'm a computer science student from Algeria with six years of coding. I like cle
       Free course website for beginners. You write code on the page and it tells you if it is right.
     </td>
     <td width="33%" valign="top">
-      <a href="https://ecostock-delta.vercel.app"><img src="./assets/card-ecostock.jpg" alt="EcoStock Today page" width="100%" /></a><br />
+      <a href="https://ecostock-delta.vercel.app"><img src="./assets/card-ecostock.jpg" alt="EcoStock home page with a 3D shelf" width="100%" /></a><br />
       <a href="#ecostock"><b>EcoStock</b></a><br />
       Stock, debts and real profit for small shops, in English, French and Arabic.
     </td>
@@ -28,14 +28,50 @@ I'm a computer science student from Algeria with six years of coding. I like cle
 
 Choose a picture to open the site, or a name to read more below.
 
-## What I work with
+## Skills
 
-<table>
-  <tr><td><b>Front end</b></td><td>React, TypeScript, JavaScript, HTML and CSS</td></tr>
-  <tr><td><b>Back end</b></td><td>Node.js, PostgreSQL, SQLite, MySQL</td></tr>
-  <tr><td><b>Studies</b></td><td>Java and OOP, C, algorithms, computer architecture</td></tr>
-  <tr><td><b>Learning now</b></td><td>Cybersecurity</td></tr>
-</table>
+<p align="center">
+  <img src="./assets/skills-banner.svg" alt="Tools. Languages. Foundations. A moving row of logos." width="960" />
+</p>
+
+<p align="center">
+  <img src="./assets/stack-react.svg" alt="React" width="152" />
+  <img src="./assets/stack-typescript.svg" alt="TypeScript" width="152" />
+  <img src="./assets/stack-javascript.svg" alt="JavaScript" width="152" />
+  <img src="./assets/stack-html-css.svg" alt="HTML and CSS" width="152" /><br />
+  <img src="./assets/stack-node.svg" alt="Node.js" width="152" />
+  <img src="./assets/stack-postgresql.svg" alt="PostgreSQL" width="152" />
+  <img src="./assets/stack-mysql.svg" alt="MySQL" width="152" />
+  <img src="./assets/stack-threejs.svg" alt="Three.js" width="152" /><br />
+  <img src="./assets/stack-java.svg" alt="Java" width="152" />
+  <img src="./assets/stack-java-oop.svg" alt="Object-oriented programming in Java" width="152" />
+  <img src="./assets/stack-c.svg" alt="C" width="152" />
+  <img src="./assets/stack-python.svg" alt="Python" width="152" /><br />
+  <img src="./assets/stack-linux.svg" alt="Linux" width="152" />
+  <img src="./assets/stack-git.svg" alt="Git" width="152" />
+  <img src="./assets/stack-algorithms.svg" alt="Algorithms" width="152" />
+  <img src="./assets/stack-cybersecurity.svg" alt="Cybersecurity, learning now" width="152" />
+</p>
+
+## My GitHub
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Aminehha/Aminehha/stats/contributions.svg" alt="My contributions in the last year, month by month" width="410" />
+  <img src="./assets/languages.svg" alt="The languages my code is written in, and how many pull requests I merged" width="410" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Aminehha/Aminehha/stats/snake.svg" alt="A snake eating the squares of my contribution calendar" width="960" />
+</p>
+
+## Achievements and milestones
+
+<p align="center">
+  <a href="https://github.com/Aminehha?tab=achievements"><img src="https://raw.githubusercontent.com/Aminehha/Aminehha/stats/pull-shark.svg" alt="GitHub achievement: Pull Shark" width="200" /></a>
+  <a href="#algomania"><img src="./assets/milestone-algomania.svg" alt="Milestone: Algomania, made for an event at the University of Béjaïa" width="200" /></a>
+  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 14 lessons live on Skillora" width="200" /></a>
+  <a href="#ecostock"><img src="./assets/milestone-ecostock.svg" alt="Milestone: EcoStock in three languages" width="200" /></a>
+</p>
 
 ## The projects in detail
 
@@ -61,14 +97,28 @@ Choose a picture to open the site, or a name to read more below.
 >
 > **Work areas:** web design, web development, event organization, and security awareness.
 >
-> #### 🗺️ Explore Algomania — Routes & Features
+> #### 🗺️ Explore Algomania — Pages
 >
-> | Path | Section | Description |
+> | Path | Page | What you find there |
 > | :--- | :--- | :--- |
-> | [`/`](https://algomania-five.vercel.app/) | **🏠 Home** | Language switcher (`EN` / `FR` / `AR`) & main navigation to Event and Computer Skills |
-> | [`/tree`](https://algomania-five.vercel.app/tree) | **🌳 ALGOMANIA Event** | Interactive event tree, **Computer Generations**, **Programming**, **Legends**, **Econotique**, and mini-games (*Infopoly*, *Carte Perforée*, *Câblage*, *Monde Inversé*, *Nombre Mystère*, *Pong*, *Pierre-Feuille-Ciseaux*) |
-> | [`/skills`](https://algomania-five.vercel.app/skills) | **💻 Computer Skills** | Interactive **Solar Tracker** simulation & core computer science skill modules |
-> | [`/hardware`](https://algomania-five.vercel.app/hardware) | **🔧 Hardware Explorer** | Interactive 3D **PC Model** & **Exploded View** of CPU, GPU, RAM, SSD, Motherboard, PSU, and Cooling |
+> | [`/`](https://algomania-five.vercel.app/) | **🏠 Home** | Choose a language (`EN` / `FR` / `AR`), then the event or the computer skills |
+> | [`/tree`](https://algomania-five.vercel.app/tree) | **🌳 ALGOMANIA event** | A tree with **nine branches**, one for each part of the event (see below) |
+> | [`/skills`](https://algomania-five.vercel.app/skills) | **💻 Computer Skills** | **Ten fields**, from web development to embedded systems. Each has its fundamentals, a roadmap, courses, and how hard and in demand it is |
+> | [`/hardware`](https://algomania-five.vercel.app/hardware) | **🔧 Hardware Explorer** | A gaming PC and a laptop in **3D**: turn them, then press *Explode* to see the parts inside |
+>
+> #### 🌳 The nine branches of the event tree
+>
+> | Branch | What it shows |
+> | :--- | :--- |
+> | **🔌 Connectivity** | A catalogue of **21 connectors**, from RJ45 to optical Toslink |
+> | **🕳️ The Perforated Card** | How punched cards stored data, with a timeline that starts in 1725 |
+> | **🖥️ Computer Components** | The way into the 3D Hardware Explorer |
+> | **👤 Historical Character** | John von Neumann and Ada Lovelace |
+> | **🎮 Programming Side** | Four mini-games (*Monde Inversé*, *Nombre Mystère*, *Pierre-Feuille-Ciseaux*, *Pong*) and the C code behind them |
+> | **🎲 Computer Science Profession** | *Infopoly*, a board game about 22 IT careers |
+> | **💰 Econotique** | The bridge between economics and computer science |
+> | **☀️ Solar Tracker** | An Arduino project that turns a solar panel towards the sun, with a simulation |
+> | **🧮 The Generation of Computer** | Six generations of computers, from vacuum tubes to quantum |
 >
 > #### 📸 Preview & Demo Video
 >
@@ -134,47 +184,51 @@ Choose a picture to open the site, or a name to read more below.
 
 <a name="ecostock"></a>
 
-> ### <img src="./assets/project-ecostock.svg" alt="EcoStock — stock, customer debts and real profit for small shops" width="960" />
-> **Shop management: stock, debts & real profit**
+> ### <img src="./assets/project-ecostock.svg" alt="EcoStock — stock alerts and real profit for small shops" width="960" />
+> **Shop management: stock alerts & real profit**
 >
 > [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_EcoStock-FFCF4A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0F1C)](https://ecostock-delta.vercel.app)
 > [![Tech](https://img.shields.io/badge/React_19-TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0A0F1C)](https://github.com/Aminehha/ecostock)
-> [![Database](https://img.shields.io/badge/PostgreSQL-Full_version-4F8CFF?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0A0F1C)](https://github.com/Aminehha/ecostock)
+> [![3D](https://img.shields.io/badge/Three.js-3D_shelf-FFFFFF?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0A0F1C)](https://ecostock-delta.vercel.app)
 >
-> 🔗 **Live Website:** [https://ecostock-delta.vercel.app](https://ecostock-delta.vercel.app)
+> 🔗 **Live Demo:** [https://ecostock-delta.vercel.app](https://ecostock-delta.vercel.app), with a sample shop and no sign-up.
 >
 > **Purpose:** help a small shop see what it really earns. Buy 100 packets and sell 50, and EcoStock counts profit only on the 50 you sold.
 >
 > **What it does**
-> - **Selling:** type a name or scan a barcode, and see the profit before confirming. A sale can be returned.
-> - **Debt book:** who owes what, with every payment.
-> - **Net profit:** rent, electricity and salaries come off the profit.
-> - **To-do list:** empty shelves, goods about to expire, and stock that never sells.
+> - **Stock alerts:** empty and low products come first, with how many to buy.
+> - **Real profit:** on every sale, every product and every day.
+> - **Smart advice:** what to reorder, what never sells and what is about to expire.
+> - **Debt book and expenses:** who owes what, and the net profit after rent and electricity.
+> - **Barcodes:** scan a product with the camera.
 > - **Languages:** English, French and Arabic, with a full right-to-left layout.
 >
-> **Quality:** the same shop rules run in the browser and in PostgreSQL, and automated tests compare the two.
+> **Quality:** automated tests sell, return, restock, take payments and scan a barcode in a real browser.
 >
 > #### 🗺️ Explore EcoStock — Routes & Features
 >
 > | Path | Section | Description |
 > | :--- | :--- | :--- |
-> | [`/`](https://ecostock-delta.vercel.app/) | **🏠 Home** | An interactive shelf: drag to sell coffee and watch the **real profit** |
-> | [`/shop`](https://ecostock-delta.vercel.app/shop) | **🛒 Today** | Sell, see today's earnings, and get a **to-do list** |
-> | [`/shop/products`](https://ecostock-delta.vercel.app/shop/products) | **📦 Products** | Stock levels, prices and **profit per unit** |
-> | [`/shop/debts`](https://ecostock-delta.vercel.app/shop/debts) | **📒 Debts** | What each customer owes, with payments and history |
-> | [`/shop/reports`](https://ecostock-delta.vercel.app/shop/reports) | **📈 Reports** | Profit per day, **best earners**, and where the money went |
+> | [`/`](https://ecostock-delta.vercel.app/) | **🏠 Home** | A **3D shelf** that sells and refills. Touch a product to sell it |
+> | [`/dashboard`](https://ecostock-delta.vercel.app/dashboard) | **📊 Dashboard** | Real profit, alerts and **smart advice** |
+> | [`/products`](https://ecostock-delta.vercel.app/products) | **📦 Products** | Stock levels, prices and **profit per unit**, and a sample invoice to scan |
+> | [`/sales`](https://ecostock-delta.vercel.app/sales) | **🛒 Sales** | Every sale with its profit, and returns |
+> | [`/debts`](https://ecostock-delta.vercel.app/debts) | **📒 Debts** | What each customer owes, with payments and history |
+> | [`/expenses`](https://ecostock-delta.vercel.app/expenses) | **💸 Expenses** | Rent, electricity and transport, and the **net profit** |
+> | [`/suppliers`](https://ecostock-delta.vercel.app/suppliers) | **🚚 Suppliers** | What each one charges, and who is **cheapest** |
+> | [`/analytics`](https://ecostock-delta.vercel.app/analytics) | **📈 Analytics** | Sales and profit per day, and the **best earners** |
 >
 > #### 📸 Preview & Demo
 >
 > <p align="center">
 >   <a href="https://ecostock-delta.vercel.app">
->     <img src="./assets/ecostock-1.jpg" alt="EcoStock home page with the interactive coffee shelf" width="47%" />
->     <img src="./assets/ecostock-2.jpg" alt="EcoStock Today page with sales, monthly profit and the to-do list" width="47%" />
+>     <img src="./assets/ecostock-1.jpg" alt="EcoStock home page with the 3D shelf" width="47%" />
+>     <img src="./assets/ecostock-2.jpg" alt="EcoStock dashboard with real profit, alerts and advice" width="47%" />
 >   </a>
 > </p>
 >
 > <p align="center">
->   <img src="./assets/ecostock-demo.gif" alt="EcoStock demo: selling, taking a debt payment and switching to Arabic" width="95%" />
+>   <img src="./assets/ecostock-demo.webp" alt="EcoStock demo: the 3D shelf, a sale, a sample invoice, debts, analytics and Arabic" width="95%" />
 > </p>
 >
 > <p align="center">
