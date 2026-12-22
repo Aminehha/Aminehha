@@ -30,12 +30,12 @@ Choose a picture to open the site, or a name to read more below.
 
 ## What I work with
 
-| | |
-| :--- | :--- |
-| **Front end** | React, TypeScript, JavaScript, HTML and CSS |
-| **Back end** | Node.js, PostgreSQL, SQLite, MySQL |
-| **Studies** | Java and OOP, C, algorithms, computer architecture |
-| **Learning now** | Cybersecurity |
+<table>
+  <tr><td><b>Front end</b></td><td>React, TypeScript, JavaScript, HTML and CSS</td></tr>
+  <tr><td><b>Back end</b></td><td>Node.js, PostgreSQL, SQLite, MySQL</td></tr>
+  <tr><td><b>Studies</b></td><td>Java and OOP, C, algorithms, computer architecture</td></tr>
+  <tr><td><b>Learning now</b></td><td>Cybersecurity</td></tr>
+</table>
 
 ## The projects in detail
 
