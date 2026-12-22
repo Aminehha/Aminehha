@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+<title id="t">AmineDev</title><desc id="d">A line connects three projects: Algomania, Skillora and EcoStock. A marker travels between them.</desc>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+.m{animation:go 12s cubic-bezier(.6,0,.4,1) infinite}
+.a,.b,.c{animation:lit 12s linear infinite}.b{animation-delay:4s}.c{animation-delay:8s}
+@keyframes go{0%,24%{transform:translateX(0)}33%,57%{transform:translateX(330px)}66%,91%{transform:translateX(660px)}100%{transform:translateX(0)}}
+@keyframes lit{0%,26%{opacity:1}33%,93%{opacity:.42}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.m,.a,.b,.c{animation:none}}
+</style>
+<rect width="960" height="300" rx="18" fill="#0d1430"/>
+<text x="48" y="104" font-size="72" font-weight="800" letter-spacing="-2" fill="#f3f6ff">AmineDev</text>
+<text x="51" y="144" font-size="23" fill="#b4c0e4">Full-stack developer in Algeria. I build web apps people can use.</text>
+<path d="M150 208H810" stroke="#3a4a86" stroke-width="7" stroke-linecap="round"/>
+<g font-size="19" font-weight="650" text-anchor="middle" fill="#f3f6ff">
+<g class="a"><circle cx="150" cy="208" r="13" fill="#0d1430" stroke="#22d3ee" stroke-width="6"/><text x="150" y="262">Algomania</text></g>
+<g class="b"><circle cx="480" cy="208" r="13" fill="#0d1430" stroke="#4c92ff" stroke-width="6"/><text x="480" y="262">Skillora</text></g>
+<g class="c"><circle cx="810" cy="208" r="13" fill="#0d1430" stroke="#ffcf4a" stroke-width="6"/><text x="810" y="262">EcoStock</text></g></g>
+<g class="m"><circle cx="150" cy="208" r="20" fill="#0d1430" stroke="#f3f6ff" stroke-width="6"/><circle cx="150" cy="208" r="7" fill="#f3f6ff"/></g>
+</svg>

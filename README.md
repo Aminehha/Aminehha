@@ -1,67 +1,45 @@
-<!--
-PROFILE README
-Upload this README.md and the assets/ folder to your profile repository.
-The repository name must match your current GitHub username.
-
-CONTACT LINKS
-At the bottom, replace the two placeholder URLs and uncomment the link block.
-Only include public contact information you want displayed on your profile.
--->
-
 <p align="center">
-  <img src="./assets/aurora-banner.svg" alt="Amine Kebabe — animated blue and violet Aurora banner" width="960" />
+  <img src="./assets/banner.svg" alt="AmineDev, full-stack developer in Algeria. A line connects three projects: Algomania, Skillora and EcoStock." width="960" />
 </p>
 
-<h1 align="center">Amine Kebab</h1>
-
-<p align="center">
-  <img src="./assets/typing-headline.svg" alt="Full-stack Developer. Open to collaboration." width="640" />
-</p>
-
-<p align="center">
-  <a href="#about">About</a> ·
-  <a href="#skills">Skills</a> ·
-  <a href="#selected-work">Work</a> ·
-  <a href="#current-focus">Focus</a> ·
-  <a href="#collaboration">Collaborate</a>
-</p>
-
-## About
-
-I'm **Amine Kebab**, also known as **amindev** — a full-stack developer with **six years of coding** across studies, personal projects, and client work.
-
-I care about clear interfaces, simple design, and security awareness. My work brings together web development and computer science, with room to keep learning and collaborate.
-
-## Skills
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/skills-banner-mobile.svg" />
-    <img src="./assets/skills-banner.svg" alt="Skills and foundations: React, JavaScript, Node.js, MySQL, Java, C, Java OOP, and basic cybersecurity" width="960" />
-  </picture>
-</p>
-
-**Main web stack**
-
-<p align="center">
-  <img src="./assets/stack-react.svg" alt="React" width="160" />
-  <img src="./assets/stack-javascript.svg" alt="JavaScript" width="160" />
-  <img src="./assets/stack-node.svg" alt="Node.js" width="160" />
-  <img src="./assets/stack-mysql.svg" alt="MySQL" width="160" />
-</p>
-
-**Languages, principles, and security knowledge**
-
-<p align="center">
-  <img src="./assets/stack-java.svg" alt="Java" width="160" />
-  <img src="./assets/stack-c.svg" alt="C programming language" width="160" />
-  <img src="./assets/stack-java-oop.svg" alt="Object-oriented programming in Java" width="160" />
-  <img src="./assets/stack-cybersecurity.svg" alt="Cybersecurity — basic knowledge" width="160" />
-</p>
-
-My cybersecurity knowledge is **basic**. **Computer architecture** is a current learning focus.
+I'm a computer science student from Algeria with six years of coding. I like clear interfaces, honest numbers and code that is tested.
 
 ## Selected work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://algomania-five.vercel.app"><img src="./assets/card-algomania.jpg" alt="Algomania home page" width="100%" /></a><br />
+      <a href="#algomania"><b>Algomania</b></a><br />
+      Website for a computer science event at the University of Béjaïa, with 3D and mini-games.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://skillora-one-rose.vercel.app"><img src="./assets/card-skillora.jpg" alt="Skillora course map" width="100%" /></a><br />
+      <a href="#skillora"><b>Skillora</b></a><br />
+      Free course website for beginners. You write code on the page and it tells you if it is right.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://ecostock-delta.vercel.app"><img src="./assets/card-ecostock.jpg" alt="EcoStock Today page" width="100%" /></a><br />
+      <a href="#ecostock"><b>EcoStock</b></a><br />
+      Stock, debts and real profit for small shops, in English, French and Arabic.
+    </td>
+  </tr>
+</table>
+
+Choose a picture to open the site, or a name to read more below.
+
+## What I work with
+
+| | |
+| :--- | :--- |
+| **Front end** | React, TypeScript, JavaScript, HTML and CSS |
+| **Back end** | Node.js, PostgreSQL, SQLite, MySQL |
+| **Studies** | Java and OOP, C, algorithms, computer architecture |
+| **Learning now** | Cybersecurity |
+
+## The projects in detail
+
+<a name="algomania"></a>
 
 > ### <img src="./assets/project-algomania.svg" alt="Algomania — university event website and event organization" width="960" />
 > **Event website & event organization**
@@ -104,6 +82,8 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 > <p align="center">
 >   <a href="./assets/algomania-demo.mp4">🎥 <b>Watch Algomania 1.0 Walkthrough Video</b></a>
 > </p>
+
+<a name="skillora"></a>
 
 > ### <img src="./assets/project-skillora.svg" alt="Skillora — learn to code on a metro map" width="960" />
 > **A free course website for beginners**
@@ -152,6 +132,8 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 >   <a href="https://github.com/Aminehha/skillora">📖 <b>Read more about Skillora</b></a>
 > </p>
 
+<a name="ecostock"></a>
+
 > ### <img src="./assets/project-ecostock.svg" alt="EcoStock — stock, customer debts and real profit for small shops" width="960" />
 > **Shop management: stock, debts & real profit**
 >
@@ -199,27 +181,9 @@ My cybersecurity knowledge is **basic**. **Computer architecture** is a current 
 >   <a href="https://github.com/Aminehha/ecostock">📖 <b>Read more about EcoStock</b></a>
 > </p>
 
-<!--
-PROJECT LINKS
-These projects are not yet published on GitHub.
-Add their actual repository or demo links here when available.
--->
+## Work with me
 
-## Current focus
+I'm open to web projects and collaboration.
 
-Currently learning more about:
-
-- **Cybersecurity**
-- **Computer architecture**
-
-## Collaboration
-
-I'm open to collaboration on **web development and computer science projects**.
-
-<!--
-PUBLIC CONTACT LINKS
-Replace the placeholder URLs, then remove the comment markers around the
-following line to display your links:
-
-[LinkedIn](PASTE_YOUR_LINKEDIN_URL_HERE) · [Portfolio](PASTE_YOUR_PORTFOLIO_URL_HERE)
--->
+- Want Skillora with your own courses? [Send a request](https://github.com/Aminehha/skillora/issues/new?template=request.yml)
+- Want EcoStock for your shop? [Send a request](https://github.com/Aminehha/ecostock/issues/new?template=request.yml)
