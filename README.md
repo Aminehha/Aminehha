@@ -69,7 +69,7 @@ Choose a picture to open the site, or a name to read more below.
 <p align="center">
   <img src="./assets/milestone-teamwork.svg" alt="Strength: great team player. I share, I listen, and we finish together" width="200" />
   <a href="#algomania"><img src="./assets/milestone-algomania.svg" alt="Milestone: Algomania, made for an event at the University of Béjaïa" width="200" /></a>
-  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 14 lessons live on Skillora" width="200" /></a>
+  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 94 lessons live on Skillora" width="200" /></a>
   <a href="#ecostock"><img src="./assets/milestone-ecostock.svg" alt="Milestone: EcoStock in three languages" width="200" /></a>
 </p>
 
@@ -147,7 +147,11 @@ Choose a picture to open the site, or a name to read more below.
 > **Purpose:** help beginners start coding. You read a little, write code on the page, and it tells you if it is right. The courses are drawn as a metro map: a line is a course, a dot is a lesson, and a square is a project.
 >
 > **What it does**
-> - **Lessons you run:** 14 lessons in web pages, JavaScript and algorithms. The page checks your code and says what is missing.
+> - **Lessons you run:** 94 lessons on 11 lines: web pages, style, JavaScript, the browser, internet, algorithms, Python, databases, the command line, Git and security. The page checks your code and says what is missing.
+> - **The real thing:** Python and SQL run in your browser, and a practice terminal has Linux commands and Git.
+> - **Six whole websites:** you get the picture and write the code, part by part.
+> - **Quizzes:** three questions after each lesson, an exam for each line, and wrong answers come back later.
+> - **Three languages:** English, French and Arabic.
 > - **Projects:** a final project for every line, with tasks and an editor.
 > - **Free accounts:** start as a guest, then save your progress online and go on from any device.
 > - **Friends:** add a friend with a code and see each other on the map.
@@ -161,6 +165,8 @@ Choose a picture to open the site, or a name to read more below.
 > | :--- | :--- | :--- |
 > | [`/`](https://skillora-one-rose.vercel.app/) | **🚇 Courses** | What Skillora is, the **course map**, and your next lesson |
 > | [`/learn/js/loops`](https://skillora-one-rose.vercel.app/learn/js/loops) | **💻 Lesson** | Read, change the code, **run it** and get checked |
+> | [`/challenges`](https://skillora-one-rose.vercel.app/challenges) | **🌐 Challenges** | Six **whole websites** to build from a picture |
+> | [`/quizzes`](https://skillora-one-rose.vercel.app/quizzes) | **❓ Quizzes** | Exams, and questions to try again |
 > | [`/projects`](https://skillora-one-rose.vercel.app/projects) | **🛠️ Projects** | Final projects and your own ideas, with **task lists** |
 > | [`/friends`](https://skillora-one-rose.vercel.app/friends) | **👥 Friends** | Everyone at their stop on the map |
 > | [`/files`](https://skillora-one-rose.vercel.app/files) | **📝 Files** | Notes and small files |
@@ -169,13 +175,13 @@ Choose a picture to open the site, or a name to read more below.
 >
 > <p align="center">
 >   <a href="https://skillora-one-rose.vercel.app">
->     <img src="./assets/skillora-1.jpg" alt="Skillora first page with a short explanation and three steps" width="47%" />
->     <img src="./assets/skillora-2.jpg" alt="A Skillora lesson with code and its result" width="47%" />
+>     <img src="./assets/skillora-1.jpg" alt="The Skillora course map with the next lesson on top" width="47%" />
+>     <img src="./assets/skillora-2.jpg" alt="A Python lesson on Skillora with code and its result" width="47%" />
 >   </a>
 > </p>
 >
 > <p align="center">
->   <img src="./assets/skillora-demo.gif" alt="Skillora demo: a new visitor follows the tips, fixes the code and fills in the first dot" width="95%" />
+>   <img src="./assets/skillora-demo.gif" alt="Skillora demo: a web page, a Python program and terminal commands fill in dots on the map" width="95%" />
 > </p>
 >
 > <p align="center">
