@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="AmineDev, full-stack developer in Algeria. A line connects three projects: Algomania, Skillora and EcoStock." width="960" />
 </p>
 
-I'm a computer science student from Algeria with six years of coding. I like clear interfaces, honest numbers and code that is tested.
+I'm a computer science student from Algeria with six years of coding. I like clear interfaces, honest numbers and code that is tested. I am also very good at working in a team: I share my work early, listen to others, and help until we finish together.
 
 ## Selected work
 
@@ -64,10 +64,10 @@ Choose a picture to open the site, or a name to read more below.
   <img src="https://raw.githubusercontent.com/Aminehha/Aminehha/stats/snake.svg" alt="A snake eating the squares of my contribution calendar" width="960" />
 </p>
 
-## Milestones
+## Strengths and milestones
 
 <p align="center">
-  <img src="./assets/milestone-teamwork.svg" alt="Milestone: Teamwork, building projects with other developers" width="200" />
+  <img src="./assets/milestone-teamwork.svg" alt="Strength: great team player. I share, I listen, and we finish together" width="200" />
   <a href="#algomania"><img src="./assets/milestone-algomania.svg" alt="Milestone: Algomania, made for an event at the University of Béjaïa" width="200" /></a>
   <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 14 lessons live on Skillora" width="200" /></a>
   <a href="#ecostock"><img src="./assets/milestone-ecostock.svg" alt="Milestone: EcoStock in three languages" width="200" /></a>
