@@ -1,5 +1,5 @@
 name: Daily pictures
-# Redraws the contribution card, the snake and the achievement every day, and keeps them on the "stats" branch.
+# Redraws the contribution card and the snake every day, and keeps them on the "stats" branch.
 on:
   schedule:
     - cron: "23 5 * * *"

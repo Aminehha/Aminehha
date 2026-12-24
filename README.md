@@ -64,10 +64,10 @@ Choose a picture to open the site, or a name to read more below.
   <img src="https://raw.githubusercontent.com/Aminehha/Aminehha/stats/snake.svg" alt="A snake eating the squares of my contribution calendar" width="960" />
 </p>
 
-## Achievements and milestones
+## Milestones
 
 <p align="center">
-  <a href="https://github.com/Aminehha?tab=achievements"><img src="https://raw.githubusercontent.com/Aminehha/Aminehha/stats/pull-shark.svg" alt="GitHub achievement: Pull Shark" width="200" /></a>
+  <img src="./assets/milestone-teamwork.svg" alt="Milestone: Teamwork, building projects with other developers" width="200" />
   <a href="#algomania"><img src="./assets/milestone-algomania.svg" alt="Milestone: Algomania, made for an event at the University of Béjaïa" width="200" /></a>
   <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 14 lessons live on Skillora" width="200" /></a>
   <a href="#ecostock"><img src="./assets/milestone-ecostock.svg" alt="Milestone: EcoStock in three languages" width="200" /></a>
