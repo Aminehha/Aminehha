@@ -81,25 +81,4 @@ ${body}
 </svg>
 `);
 
-// Pull Shark, with the level GitHub shows. When GitHub can't be read today, yesterday's picture stays.
-try {
-  const page = await fetch(`https://github.com/${login}?tab=achievements`).then((r) => r.text());
-  const card = /alt="Achievement: Pull Shark"[\s\S]{0,1500}/.exec(page)?.[0];
-  if (!card) throw new Error("Pull Shark is not on the page");
-  const level = /achievement-tier-label[^>]*>\s*(x\d)/.exec(card)?.[1] ?? "";
-  const art = await fetch("https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png");
-  if (!art.ok) throw new Error(`badge picture: ${art.status}`);
-  const picture = Buffer.from(await art.arrayBuffer()).toString("base64");
-  const merged = { "": 2, x2: 16, x3: 128, x4: 1024 }[level];
-  writeFileSync(`${out}/pull-shark.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="256" viewBox="0 0 200 256" role="img" aria-label="GitHub achievement: Pull Shark ${level}, for ${merged} or more merged pull requests.">
-<style>.m{animation:m 5s ease-in-out infinite}@keyframes m{50%{transform:translateY(-5px)}}@media (prefers-reduced-motion:reduce){.m{animation:none}}</style>
-<defs><radialGradient id="l" cx=".5" cy=".3" r=".6"><stop stop-color="#3ee6a8" stop-opacity=".25"/><stop offset="1" stop-color="#3ee6a8" stop-opacity="0"/></radialGradient></defs>
-<rect x=".75" y=".75" width="198.500" height="254.500" rx="16" fill="#0b1020" stroke="#344562" stroke-width="1.5"/><rect width="200" height="256" rx="16" fill="url(#l)"/>
-<g class="m"><image x="39" y="14" width="122" height="122" href="data:image/png;base64,${picture}"/>${level && `<rect x="122" y="106" width="38" height="24" rx="12" fill="#f0b27a"/><text x="141" y="123" text-anchor="middle" fill="#3b1f07" ${FONT} font-size="14.500" font-weight="800">${level}</text>`}</g>
-<text x="100" y="162" text-anchor="middle" fill="#3ee6a8" ${FONT} font-size="13" font-weight="600">GitHub achievement</text><text x="100" y="186" text-anchor="middle" fill="#f3f6ff" ${FONT} font-size="19" font-weight="750">Pull Shark</text>
-<text x="100" y="210" text-anchor="middle" fill="#b3c2d9" ${FONT} font-size="13.500">${merged} or more pull</text><text x="100" y="229" text-anchor="middle" fill="#b3c2d9" ${FONT} font-size="13.500">requests merged</text></svg>
-`);
-} catch (error) {
-  console.log(`::warning::Pull Shark picture not updated: ${error.message}`);
-}
 console.log(calendar.totalContributions, "contributions,", active, "active days");
