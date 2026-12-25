@@ -69,7 +69,7 @@ Choose a picture to open the site, or a name to read more below.
 <p align="center">
   <img src="./assets/milestone-teamwork.svg" alt="Strength: great team player. I share, I listen, and we finish together" width="200" />
   <a href="#algomania"><img src="./assets/milestone-algomania.svg" alt="Milestone: Algomania, made for an event at the University of Béjaïa" width="200" /></a>
-  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 94 lessons live on Skillora" width="200" /></a>
+  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 145 lessons live on Skillora" width="200" /></a>
   <a href="#ecostock"><img src="./assets/milestone-ecostock.svg" alt="Milestone: EcoStock in three languages" width="200" /></a>
 </p>
 
@@ -147,7 +147,7 @@ Choose a picture to open the site, or a name to read more below.
 > **Purpose:** help beginners start coding. You read a little, write code on the page, and it tells you if it is right. The courses are drawn as a metro map: a line is a course, a dot is a lesson, and a square is a project.
 >
 > **What it does**
-> - **Lessons you run:** 94 lessons on 11 lines: web pages, style, JavaScript, the browser, internet, algorithms, Python, databases, the command line, Git and security. The page checks your code and says what is missing.
+> - **Lessons you run:** 145 lessons on 15 lines: web pages, style, JavaScript, the browser, internet, algorithms, Python, servers, MySQL, the command line, Git and security. The page checks your code and says what is missing.
 > - **The real thing:** Python and SQL run in your browser, and a practice terminal has Linux commands and Git.
 > - **Six whole websites:** you get the picture and write the code, part by part.
 > - **Quizzes:** three questions after each lesson, an exam for each line, and wrong answers come back later.
