@@ -69,7 +69,7 @@ Choose a picture to open the site, or a name to read more below.
 <p align="center">
   <img src="./assets/milestone-teamwork.svg" alt="Strength: great team player. I share, I listen, and we finish together" width="200" />
   <a href="#algomania"><img src="./assets/milestone-algomania.svg" alt="Milestone: Algomania, made for an event at the University of Béjaïa" width="200" /></a>
-  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 174 lessons live on Skillora" width="200" /></a>
+  <a href="#skillora"><img src="./assets/milestone-skillora.svg" alt="Milestone: 314 lessons live on Skillora" width="200" /></a>
   <a href="#ecostock"><img src="./assets/milestone-ecostock.svg" alt="Milestone: EcoStock in three languages" width="200" /></a>
 </p>
 
@@ -147,9 +147,10 @@ Choose a picture to open the site, or a name to read more below.
 > **Purpose:** help beginners start coding. You read a little, write code on the page, and it tells you if it is right. The courses are drawn as a metro map: a line is a course, a dot is a lesson, and a square is a project.
 >
 > **What it does**
-> - **Lessons you run:** 174 lessons on 17 lines: HTML, style, JavaScript, the browser, internet, algorithms, Python, servers, MySQL, the command line, Git and security. The page checks your code and says what is missing.
+> - **Lessons you run:** 314 lessons on 31 lines: HTML, style, JavaScript, the browser, internet, algorithms, Python, servers, MySQL, the command line, Git and security. The page checks your code and says what is missing.
 > - **The real thing:** Python and SQL run in your browser, and a practice terminal has Linux commands and Git.
 > - **Six whole websites:** you get the picture and write the code, part by part.
+> - **Ten big jobs:** database systems, Python servers and scripts, rescues in the terminal, and security tests on your own practice shop.
 > - **Quizzes:** three questions after each lesson, an exam for each line, and wrong answers come back later.
 > - **Three languages:** English, French and Arabic.
 > - **Projects:** a final project for every line, with tasks and an editor.
@@ -165,7 +166,7 @@ Choose a picture to open the site, or a name to read more below.
 > | :--- | :--- | :--- |
 > | [`/`](https://skillora-one-rose.vercel.app/) | **🚇 Courses** | What Skillora is, the **course map**, and your next lesson |
 > | [`/learn/js/loops`](https://skillora-one-rose.vercel.app/learn/js/loops) | **💻 Lesson** | Read, change the code, **run it** and get checked |
-> | [`/challenges`](https://skillora-one-rose.vercel.app/challenges) | **🌐 Challenges** | Six **whole websites** to build from a picture |
+> | [`/challenges`](https://skillora-one-rose.vercel.app/challenges) | **🌐 Challenges** | Six **whole websites** and ten **big jobs**: databases, servers, scripts, terminal, security |
 > | [`/quizzes`](https://skillora-one-rose.vercel.app/quizzes) | **❓ Quizzes** | Exams, and questions to try again |
 > | [`/projects`](https://skillora-one-rose.vercel.app/projects) | **🛠️ Projects** | Final projects and your own ideas, with **task lists** |
 > | [`/friends`](https://skillora-one-rose.vercel.app/friends) | **👥 Friends** | Everyone at their stop on the map |
